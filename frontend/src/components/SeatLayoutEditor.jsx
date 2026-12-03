@@ -301,7 +301,7 @@ const SeatLayoutEditor = ({ initialName = '', initialLayout = [], onSave, saving
                 <aside className="space-y-6 border-b border-white/[0.08] p-5 sm:p-6 xl:border-b-0 xl:border-r">
                     <label className="block">
                         <span className="mb-2 block text-xs font-bold uppercase tracking-[0.12em] text-slate-400">Screen name</span>
-                        <input className="input-field" value={name} onChange={event => setName(event.target.value)} placeholder="e.g. Colombo IMAX · Hall 1" />
+                        <input className="input-field" value={name} onChange={event => setName(event.target.value)} placeholder="e.g. CD sagar imax · Hall 1" />
                     </label>
 
                     <div>
