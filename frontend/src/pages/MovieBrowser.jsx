@@ -42,7 +42,7 @@ const MovieBrowser = () => {
 
     useEffect(() => {
         let active = true;
-        Promise.all([cinemaApi.getCatalogFilters(), cinemaApi.listAdminMovies()])
+        Promise.all([cinemaApi.getCatalogFilters(), cinemaApi.listNowShowing(defaultFilterState)])
             .then(([filterData, movieData]) => {
                 if (!active) return;
                 setFilterOptions(filterData);
